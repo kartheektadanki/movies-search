@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap');
+
+*{
+    box-sizing: border-box;
+    
+}
+
+body{
+    margin: 0;
+    background-color: #cd094e;
+     font-family: "Poppins", sans-serif;
+}
+
+header{
+    background-color: #0099f1;
+    padding: 1rem;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.search {
+padding: 0.5rem 1rem;
+border-radius: 50px;
+border: 2px solid #22254b;
+background-color: transparent;
+font-family: inherit;
+color: #eee;
+font-size: 1rem;
+}
+
+.search::placeholder{
+    color: #afb2dc;
+}
+
+.search:focus{
+    outline: none;
+    background-color: #05082c;
+}
+
+
+main{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+/* ye baad me dekhte hai */
+
+.movie{
+    box-shadow: 0 4px 5px rgba(1, 255, 107, 0.541);
+    border-radius: 3px;
+    width: 300px;
+    background-color: #0a88f0;
+    margin: 1rem;
+    overflow: hidden;
+    position: relative;
+
+}
+
+.movie img{
+ width: 100%;
+   
+}
+
+.movie-info{
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 1rem 1rem;
+    color: #e63b3b;
+    letter-spacing: 0.5px;
+    align-items: center;
+}
+
+.movie-info h3{
+    margin: 0;
+}
+
+.movie-info span{
+    background-color: #22254b;
+    padding: 0.25rem 0.5rem;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+.movie-info span.green{
+    color: rgb(46, 194, 46);
+}
+.movie-info span.orange{
+ color: orange;
+}
+.movie-info span.red{
+    color: red;
+
+}
+
+.overview{
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    background-color: #cf2020;
+    padding: 2rem;
+    transform: translateY(100%);
+    transition: transform 1s ease-in;
+    max-width: 100%;
+    overflow: auto;
+
+
+
+}
+
+.movie:hover .overview{
+    transform: translateY(0);
+
+}
+
+.overview h4{
+    margin-top: 0;
+}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap');
+*{
+    box-sizing: border-box;
+    
+}
+body{
+    margin: 0;
+    background-color: #cd094e;
+     font-family: "Poppins", sans-serif;
+}
+header{
+    background-color: #e92640;
+    padding: 1rem;
+    display: flex;
+    justify-content: flex-end;
+}
+.search {
+padding: 0.5rem 1rem;
+border-radius: 50px;
+border: 2px solid #9b9fd4;
+background-color: transparent;
+font-family: inherit;
+color: #eee;
+font-size: 1rem;
+}
+.search::placeholder{
+    color: #afb2dc;
+}
+.search:focus{
+    outline: none;
+    background-color: #979bca;
+}
+main{
+    display: flex;
+    flex-wrap: wrap;
+}
+/* ye baad me dekhte hai */
+.movie{
+    box-shadow: 0 4px 5px rgba(201, 93, 93, 0.2);
+    border-radius: 3px;
+    width: 300px;
+    background-color: #6bc9cc;
+    margin: 1rem;
+    overflow: hidden;
+    position: relative;
+}
+.movie img{
+ width: 100%;
+   
+}
+.movie-info{
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 1rem 1rem;
+    color: #f1eded;
+    letter-spacing: 0.5px;
+    align-items: center;
+}
+.movie-info h3{
+    margin: 0;
+}
+.movie-info span{
+    background-color: #3375cc;
+    padding: 0.25rem 0.5rem;
+    border-radius: 3px;
+    font-weight: bold;
+}
+.movie-info span.green{
+    color: rgb(46, 194, 46);
+}
+.movie-info span.orange{
+ color: orange;
+}
+.movie-info span.red{
+    color: red;
+}
+.overview{
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    background-color: #fff;
+    padding: 2rem;
+    transform: translateY(100%);
+    transition: transform 1s ease-in;
+    max-width: 100%;
+    overflow: auto;
+}
+.movie:hover .overview{
+    transform: translateY(0);
+}
+.overview h4{
+    margin-top: 0;
+}
+body {
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://in.images.search.yahoo.com/yhs/search;_ylt=Awr1QVAf.P5ovLAzkwrnHgx.;_ylu=Y29sbwMEcG9zAzEEdnRpZAMEc2VjA3Nj?p=movies+websitebackground&type=type80160-2972165294&param1=2348966506&hsimp=yhs-002&hspart=sz&ei=UTF-8&fr=yhs-sz-002&th=115&tw=201.9&imgurl=https%3A%2F%2Fstatic.vecteezy.com%2Fsystem%2Fresources%2Fpreviews%2F043%2F555%2F242%2Fnon_2x%2Frealistic-3d-cinema-film-strip-in-perspective-isolated-on-blue-background-template-cinema-festival-movie-design-cinema-film-strip-for-ad-poster-presentation-show-brochure-banner-or-flyer-vector.jpg&rurl=https%3A%2F%2Fwww.vecteezy.com%2Fvector-art%2F43555242-realistic-3d-cinema-film-strip-in-perspective-isolated-on-blue-background-template-cinema-festival-movie-design-cinema-film-strip-for-ad-poster-presentation-show-brochure-banner-or-flyer&size=55KB&name=Realistic+3D+cinema+film+strip+in+perspective+isolated+on+blue+...&oid=2&h=980&w=1715&turl=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.z3QWWbN2Dflf6VWDbF7QYgHaEO%3Fpid%3DApi%26rs%3D1%26c%3D1%26qlt%3D95%26w%3D201%26h%3D115&tt=Realistic+3D+cinema+film+strip+in+perspective+isolated+on+blue+...&sigr=6zGDCBkftLZ.&sigit=KD5G5RrL7RB7&sigi=Zvp2rkurcmFl&sign=BERHeViDGQCW&sigt=BERHeViDGQCW");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+}
+header {
+  background-color: rgba(0, 0, 0, 0.7);
+}
